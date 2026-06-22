@@ -43,6 +43,16 @@ docker run -d \
   +sv_rconpassword password
 ```
 
+### Parameter Explanation
+
+| Parameter                        | Description                                                                                                                                                      |
+| -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `-iwad /data/HEXEN.WAD`          | Loads the Hexen game data file from the mounted data directory.                                                                                                  |
+| `+sv_updatemaster false`         | Disables registration with the Zandronum master server. The server will not appear in the public server browser and can only be joined via direct IP connection. |
+| `+sv_hostname "my Hexen server"` | Sets the server name displayed to connected players.                                                                                                             |
+| `+sv_rconpassword password`      | Enables remote administration (RCON) and sets the administrator password. Replace `password` with your own secure password.                                      |
+
+
 ## Check Status
 
 ```bash
