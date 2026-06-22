@@ -35,7 +35,12 @@ docker run -d \
   -p 10666:10666/udp \
   -v ~/hexen-data:/data:ro \
   --name hexen \
-  ghcr.io/maldor0r/azad1-hexen:latest
+  ghcr.io/maldor0r/azad1-hexen:latest \
+  ./zandronum-server \
+  -iwad /data/HEXEN.WAD \
+  +sv_updatemaster false \
+  +sv_hostname "my Hexen server" \
+  +sv_rconpassword password
 ```
 
 ## Check Status
